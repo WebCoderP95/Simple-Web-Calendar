@@ -1,0 +1,60 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(90deg, #170036 20%, #531C96 80%);
+  color: #fff;
+  margin: 0;
+  padding: 20px;
+}
+
+#calendar {
+  display: flex;
+  flex-direction: column;
+  max-width: 900px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+h2 {
+  margin-bottom: 10px;
+  border-left: 5px solid #6c63ff;
+  padding-left: 10px;
+}
+
+.month {
+  background: #1a1a2e;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.month h3 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #6c63ff;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+}
+
+.days div {
+  background: #22223b;
+  padding: 10px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+
+.days div:hover {
+  background: #4a4e69;
+  cursor: pointer;
+  transform: scale(1.05);
+}
+
+.today {
+  background: #ff595e !important;
+  font-weight: bold;
+}
